@@ -1,0 +1,15 @@
+C:\Users\saram\source\repos\RequestsManagement\RequestsManagement.Api\RequestsManagement.Infrastructure\bin\Debug\net8.0\RequestsManagement.Infrastructure.deps.json
+C:\Users\saram\source\repos\RequestsManagement\RequestsManagement.Api\RequestsManagement.Infrastructure\bin\Debug\net8.0\RequestsManagement.Infrastructure.dll
+C:\Users\saram\source\repos\RequestsManagement\RequestsManagement.Api\RequestsManagement.Infrastructure\bin\Debug\net8.0\RequestsManagement.Infrastructure.pdb
+C:\Users\saram\source\repos\RequestsManagement\RequestsManagement.Api\RequestsManagement.Infrastructure\bin\Debug\net8.0\RequestsManagement.Core.dll
+C:\Users\saram\source\repos\RequestsManagement\RequestsManagement.Api\RequestsManagement.Infrastructure\bin\Debug\net8.0\RequestsManagement.Core.pdb
+C:\Users\saram\source\repos\RequestsManagement\RequestsManagement.Api\RequestsManagement.Infrastructure\obj\Debug\net8.0\RequestsManagement.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\saram\source\repos\RequestsManagement\RequestsManagement.Api\RequestsManagement.Infrastructure\obj\Debug\net8.0\RequestsManagement.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\saram\source\repos\RequestsManagement\RequestsManagement.Api\RequestsManagement.Infrastructure\obj\Debug\net8.0\RequestsManagement.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\saram\source\repos\RequestsManagement\RequestsManagement.Api\RequestsManagement.Infrastructure\obj\Debug\net8.0\RequestsManagement.Infrastructure.AssemblyInfo.cs
+C:\Users\saram\source\repos\RequestsManagement\RequestsManagement.Api\RequestsManagement.Infrastructure\obj\Debug\net8.0\RequestsManagement.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\saram\source\repos\RequestsManagement\RequestsManagement.Api\RequestsManagement.Infrastructure\obj\Debug\net8.0\Requests.D4A57E67.Up2Date
+C:\Users\saram\source\repos\RequestsManagement\RequestsManagement.Api\RequestsManagement.Infrastructure\obj\Debug\net8.0\RequestsManagement.Infrastructure.dll
+C:\Users\saram\source\repos\RequestsManagement\RequestsManagement.Api\RequestsManagement.Infrastructure\obj\Debug\net8.0\refint\RequestsManagement.Infrastructure.dll
+C:\Users\saram\source\repos\RequestsManagement\RequestsManagement.Api\RequestsManagement.Infrastructure\obj\Debug\net8.0\RequestsManagement.Infrastructure.pdb
+C:\Users\saram\source\repos\RequestsManagement\RequestsManagement.Api\RequestsManagement.Infrastructure\obj\Debug\net8.0\ref\RequestsManagement.Infrastructure.dll

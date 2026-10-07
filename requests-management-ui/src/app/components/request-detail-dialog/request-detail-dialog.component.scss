@@ -1,0 +1,109 @@
+.dialog-wrapper {
+  padding: 8px;
+}
+
+.dialog-title {
+  margin-bottom: 16px;
+  font-size: 1.3rem;
+  color: #1976d2;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 16px;
+  background-color: #f8f9fa;
+  padding: 12px;
+  border-radius: 6px;
+}
+
+.detail-row {
+  font-size: 0.95rem;
+
+  strong {
+    color: #444;
+    margin-left: 6px;
+  }
+
+  span {
+    color: #111;
+  }
+}
+
+.field-row {
+  margin-top: 12px;
+
+  .w-100 {
+    width: 100%;
+  }
+}
+
+.divider {
+  margin: 20px 0;
+  border: 0;
+  border-top: 1px solid #e0e0e0;
+}
+
+.history-section {
+  h3 {
+    font-size: 1.05rem;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #333;
+  }
+
+  .spinner-container {
+    display: flex;
+    justify-content: center;
+    padding: 12px 0;
+  }
+
+  .empty-history {
+    color: #777;
+    font-style: italic;
+    font-size: 0.9rem;
+  }
+
+  .history-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    max-height: 160px;
+    overflow-y: auto;
+
+    .history-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 12px;
+      margin-bottom: 6px;
+      background-color: #f9f9f9;
+      border-radius: 4px;
+      border-right: 3px solid #1976d2;
+      font-size: 0.9rem;
+
+      .history-date {
+        color: #666;
+        font-size: 0.85rem;
+      }
+
+      .history-desc {
+        color: #333;
+      }
+    }
+  }
+}
+
+.dialog-actions {
+  padding-top: 16px;
+}
+
+::ng-deep .error-snackbar {
+  background-color: #d32f2f !important;
+  color: #ffffff !important;
+
+  .mat-mdc-button {
+    color: #ffffff !important;
+  }
+}

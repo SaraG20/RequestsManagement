@@ -1,0 +1,467 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{399C5933-CA48-4EF5-8536-54EB60384DE2}|RequestsManagement.Tests\\RequestsManagement.Tests.csproj|c:\\users\\saram\\source\\repos\\requestsmanagement\\requestsmanagement.api\\requestsmanagement.tests\\requestservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{399C5933-CA48-4EF5-8536-54EB60384DE2}|RequestsManagement.Tests\\RequestsManagement.Tests.csproj|solutionrelative:requestsmanagement.tests\\requestservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D99F273-2076-438C-8E1D-6ABF1ABAE4E9}|RequestsManagement.Infrastructure\\RequestsManagement.Infrastructure.csproj|c:\\users\\saram\\source\\repos\\requestsmanagement\\requestsmanagement.api\\requestsmanagement.infrastructure\\services\\requestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D99F273-2076-438C-8E1D-6ABF1ABAE4E9}|RequestsManagement.Infrastructure\\RequestsManagement.Infrastructure.csproj|solutionrelative:requestsmanagement.infrastructure\\services\\requestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE7698F1-C9FC-448F-8941-E446741C0109}|RequestsManagement.Api\\RequestsManagement.Api.csproj|c:\\users\\saram\\source\\repos\\requestsmanagement\\requestsmanagement.api\\requestsmanagement.api\\controllers\\requestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE7698F1-C9FC-448F-8941-E446741C0109}|RequestsManagement.Api\\RequestsManagement.Api.csproj|solutionrelative:requestsmanagement.api\\controllers\\requestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8D8874A-BE17-4185-B025-F203A0469A25}|RequestsManagement.Core\\RequestsManagement.Core.csproj|c:\\users\\saram\\source\\repos\\requestsmanagement\\requestsmanagement.api\\requestsmanagement.core\\dtos\\bulkupdatestatusitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8D8874A-BE17-4185-B025-F203A0469A25}|RequestsManagement.Core\\RequestsManagement.Core.csproj|solutionrelative:requestsmanagement.core\\dtos\\bulkupdatestatusitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE7698F1-C9FC-448F-8941-E446741C0109}|RequestsManagement.Api\\RequestsManagement.Api.csproj|c:\\users\\saram\\source\\repos\\requestsmanagement\\requestsmanagement.api\\requestsmanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE7698F1-C9FC-448F-8941-E446741C0109}|RequestsManagement.Api\\RequestsManagement.Api.csproj|solutionrelative:requestsmanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D99F273-2076-438C-8E1D-6ABF1ABAE4E9}|RequestsManagement.Infrastructure\\RequestsManagement.Infrastructure.csproj|c:\\users\\saram\\source\\repos\\requestsmanagement\\requestsmanagement.api\\requestsmanagement.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D99F273-2076-438C-8E1D-6ABF1ABAE4E9}|RequestsManagement.Infrastructure\\RequestsManagement.Infrastructure.csproj|solutionrelative:requestsmanagement.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D99F273-2076-438C-8E1D-6ABF1ABAE4E9}|RequestsManagement.Infrastructure\\RequestsManagement.Infrastructure.csproj|c:\\users\\saram\\source\\repos\\requestsmanagement\\requestsmanagement.api\\requestsmanagement.infrastructure\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D99F273-2076-438C-8E1D-6ABF1ABAE4E9}|RequestsManagement.Infrastructure\\RequestsManagement.Infrastructure.csproj|solutionrelative:requestsmanagement.infrastructure\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D99F273-2076-438C-8E1D-6ABF1ABAE4E9}|RequestsManagement.Infrastructure\\RequestsManagement.Infrastructure.csproj|c:\\users\\saram\\source\\repos\\requestsmanagement\\requestsmanagement.api\\requestsmanagement.infrastructure\\services\\cacheservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D99F273-2076-438C-8E1D-6ABF1ABAE4E9}|RequestsManagement.Infrastructure\\RequestsManagement.Infrastructure.csproj|solutionrelative:requestsmanagement.infrastructure\\services\\cacheservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8D8874A-BE17-4185-B025-F203A0469A25}|RequestsManagement.Core\\RequestsManagement.Core.csproj|c:\\users\\saram\\source\\repos\\requestsmanagement\\requestsmanagement.api\\requestsmanagement.core\\entities\\requestitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8D8874A-BE17-4185-B025-F203A0469A25}|RequestsManagement.Core\\RequestsManagement.Core.csproj|solutionrelative:requestsmanagement.core\\entities\\requestitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8D8874A-BE17-4185-B025-F203A0469A25}|RequestsManagement.Core\\RequestsManagement.Core.csproj|c:\\users\\saram\\source\\repos\\requestsmanagement\\requestsmanagement.api\\requestsmanagement.core\\entities\\requeststatushistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8D8874A-BE17-4185-B025-F203A0469A25}|RequestsManagement.Core\\RequestsManagement.Core.csproj|solutionrelative:requestsmanagement.core\\entities\\requeststatushistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8D8874A-BE17-4185-B025-F203A0469A25}|RequestsManagement.Core\\RequestsManagement.Core.csproj|c:\\users\\saram\\source\\repos\\requestsmanagement\\requestsmanagement.api\\requestsmanagement.core\\dtos\\aggregationdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8D8874A-BE17-4185-B025-F203A0469A25}|RequestsManagement.Core\\RequestsManagement.Core.csproj|solutionrelative:requestsmanagement.core\\dtos\\aggregationdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE7698F1-C9FC-448F-8941-E446741C0109}|RequestsManagement.Api\\RequestsManagement.Api.csproj|c:\\users\\saram\\source\\repos\\requestsmanagement\\requestsmanagement.api\\requestsmanagement.api\\migrations\\20261004103346_addauditlogtable.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE7698F1-C9FC-448F-8941-E446741C0109}|RequestsManagement.Api\\RequestsManagement.Api.csproj|solutionrelative:requestsmanagement.api\\migrations\\20261004103346_addauditlogtable.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE7698F1-C9FC-448F-8941-E446741C0109}|RequestsManagement.Api\\RequestsManagement.Api.csproj|c:\\users\\saram\\source\\repos\\requestsmanagement\\requestsmanagement.api\\requestsmanagement.api\\migrations\\20261006091448_addrequeststatushistorytable.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE7698F1-C9FC-448F-8941-E446741C0109}|RequestsManagement.Api\\RequestsManagement.Api.csproj|solutionrelative:requestsmanagement.api\\migrations\\20261006091448_addrequeststatushistorytable.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE7698F1-C9FC-448F-8941-E446741C0109}|RequestsManagement.Api\\RequestsManagement.Api.csproj|c:\\users\\saram\\source\\repos\\requestsmanagement\\requestsmanagement.api\\requestsmanagement.api\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE7698F1-C9FC-448F-8941-E446741C0109}|RequestsManagement.Api\\RequestsManagement.Api.csproj|solutionrelative:requestsmanagement.api\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE7698F1-C9FC-448F-8941-E446741C0109}|RequestsManagement.Api\\RequestsManagement.Api.csproj|c:\\users\\saram\\source\\repos\\requestsmanagement\\requestsmanagement.api\\requestsmanagement.api\\migrations\\20261004084336_initialcreate.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE7698F1-C9FC-448F-8941-E446741C0109}|RequestsManagement.Api\\RequestsManagement.Api.csproj|solutionrelative:requestsmanagement.api\\migrations\\20261004084336_initialcreate.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8D8874A-BE17-4185-B025-F203A0469A25}|RequestsManagement.Core\\RequestsManagement.Core.csproj|c:\\users\\saram\\source\\repos\\requestsmanagement\\requestsmanagement.api\\requestsmanagement.core\\dtos\\updaterequeststatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8D8874A-BE17-4185-B025-F203A0469A25}|RequestsManagement.Core\\RequestsManagement.Core.csproj|solutionrelative:requestsmanagement.core\\dtos\\updaterequeststatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8D8874A-BE17-4185-B025-F203A0469A25}|RequestsManagement.Core\\RequestsManagement.Core.csproj|c:\\users\\saram\\source\\repos\\requestsmanagement\\requestsmanagement.api\\requestsmanagement.core\\dtos\\requeststatushistorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8D8874A-BE17-4185-B025-F203A0469A25}|RequestsManagement.Core\\RequestsManagement.Core.csproj|solutionrelative:requestsmanagement.core\\dtos\\requeststatushistorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8D8874A-BE17-4185-B025-F203A0469A25}|RequestsManagement.Core\\RequestsManagement.Core.csproj|c:\\users\\saram\\source\\repos\\requestsmanagement\\requestsmanagement.api\\requestsmanagement.core\\dtos\\requestfilterparameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8D8874A-BE17-4185-B025-F203A0469A25}|RequestsManagement.Core\\RequestsManagement.Core.csproj|solutionrelative:requestsmanagement.core\\dtos\\requestfilterparameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8D8874A-BE17-4185-B025-F203A0469A25}|RequestsManagement.Core\\RequestsManagement.Core.csproj|c:\\users\\saram\\source\\repos\\requestsmanagement\\requestsmanagement.api\\requestsmanagement.core\\dtos\\requestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8D8874A-BE17-4185-B025-F203A0469A25}|RequestsManagement.Core\\RequestsManagement.Core.csproj|solutionrelative:requestsmanagement.core\\dtos\\requestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8D8874A-BE17-4185-B025-F203A0469A25}|RequestsManagement.Core\\RequestsManagement.Core.csproj|c:\\users\\saram\\source\\repos\\requestsmanagement\\requestsmanagement.api\\requestsmanagement.core\\dtos\\pagedresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8D8874A-BE17-4185-B025-F203A0469A25}|RequestsManagement.Core\\RequestsManagement.Core.csproj|solutionrelative:requestsmanagement.core\\dtos\\pagedresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE7698F1-C9FC-448F-8941-E446741C0109}|RequestsManagement.Api\\RequestsManagement.Api.csproj|c:\\users\\saram\\source\\repos\\requestsmanagement\\requestsmanagement.api\\requestsmanagement.api\\requestsmanagement.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EE7698F1-C9FC-448F-8941-E446741C0109}|RequestsManagement.Api\\RequestsManagement.Api.csproj|solutionrelative:requestsmanagement.api\\requestsmanagement.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D99F273-2076-438C-8E1D-6ABF1ABAE4E9}|RequestsManagement.Infrastructure\\RequestsManagement.Infrastructure.csproj|c:\\users\\saram\\source\\repos\\requestsmanagement\\requestsmanagement.api\\requestsmanagement.infrastructure\\requestsmanagement.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0D99F273-2076-438C-8E1D-6ABF1ABAE4E9}|RequestsManagement.Infrastructure\\RequestsManagement.Infrastructure.csproj|solutionrelative:requestsmanagement.infrastructure\\requestsmanagement.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE7698F1-C9FC-448F-8941-E446741C0109}|RequestsManagement.Api\\RequestsManagement.Api.csproj|c:\\users\\saram\\source\\repos\\requestsmanagement\\requestsmanagement.api\\requestsmanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EE7698F1-C9FC-448F-8941-E446741C0109}|RequestsManagement.Api\\RequestsManagement.Api.csproj|solutionrelative:requestsmanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE7698F1-C9FC-448F-8941-E446741C0109}|RequestsManagement.Api\\RequestsManagement.Api.csproj|c:\\users\\saram\\source\\repos\\requestsmanagement\\requestsmanagement.api\\requestsmanagement.api\\migrations\\20261004103346_addauditlogtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE7698F1-C9FC-448F-8941-E446741C0109}|RequestsManagement.Api\\RequestsManagement.Api.csproj|solutionrelative:requestsmanagement.api\\migrations\\20261004103346_addauditlogtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE7698F1-C9FC-448F-8941-E446741C0109}|RequestsManagement.Api\\RequestsManagement.Api.csproj|c:\\users\\saram\\source\\repos\\requestsmanagement\\requestsmanagement.api\\requestsmanagement.api\\migrations\\20261004084336_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE7698F1-C9FC-448F-8941-E446741C0109}|RequestsManagement.Api\\RequestsManagement.Api.csproj|solutionrelative:requestsmanagement.api\\migrations\\20261004084336_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE7698F1-C9FC-448F-8941-E446741C0109}|RequestsManagement.Api\\RequestsManagement.Api.csproj|c:\\users\\saram\\source\\repos\\requestsmanagement\\requestsmanagement.api\\requestsmanagement.api\\migrations\\20261006091448_addrequeststatushistorytable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE7698F1-C9FC-448F-8941-E446741C0109}|RequestsManagement.Api\\RequestsManagement.Api.csproj|solutionrelative:requestsmanagement.api\\migrations\\20261006091448_addrequeststatushistorytable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RequestsController.cs",
+              "DocumentMoniker": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Api\\Controllers\\RequestsController.cs",
+              "RelativeDocumentMoniker": "RequestsManagement.Api\\Controllers\\RequestsController.cs",
+              "ToolTip": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Api\\Controllers\\RequestsController.cs",
+              "RelativeToolTip": "RequestsManagement.Api\\Controllers\\RequestsController.cs",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAAADkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-04T09:18:30.441Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RequestService.cs",
+              "DocumentMoniker": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Infrastructure\\Services\\RequestService.cs",
+              "RelativeDocumentMoniker": "RequestsManagement.Infrastructure\\Services\\RequestService.cs",
+              "ToolTip": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Infrastructure\\Services\\RequestService.cs",
+              "RelativeToolTip": "RequestsManagement.Infrastructure\\Services\\RequestService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAmwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-06T17:47:51.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Api\\Program.cs",
+              "RelativeDocumentMoniker": "RequestsManagement.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Api\\Program.cs",
+              "RelativeToolTip": "RequestsManagement.Api\\Program.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-04T08:40:09.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RequestServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Tests\\RequestServiceTests.cs",
+              "RelativeDocumentMoniker": "RequestsManagement.Tests\\RequestServiceTests.cs",
+              "ToolTip": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Tests\\RequestServiceTests.cs",
+              "RelativeToolTip": "RequestsManagement.Tests\\RequestServiceTests.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAswIYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-06T20:54:31.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BulkUpdateStatusItem.cs",
+              "DocumentMoniker": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Core\\DTOs\\BulkUpdateStatusItem.cs",
+              "RelativeDocumentMoniker": "RequestsManagement.Core\\DTOs\\BulkUpdateStatusItem.cs",
+              "ToolTip": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Core\\DTOs\\BulkUpdateStatusItem.cs",
+              "RelativeToolTip": "RequestsManagement.Core\\DTOs\\BulkUpdateStatusItem.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwBwAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-06T18:36:54.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "RequestsManagement.Infrastructure\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "RequestsManagement.Infrastructure\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-06T17:36:46.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DbSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Infrastructure\\Data\\DbSeeder.cs",
+              "RelativeDocumentMoniker": "RequestsManagement.Infrastructure\\Data\\DbSeeder.cs",
+              "ToolTip": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Infrastructure\\Data\\DbSeeder.cs",
+              "RelativeToolTip": "RequestsManagement.Infrastructure\\Data\\DbSeeder.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-06T17:37:38.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CacheService.cs",
+              "DocumentMoniker": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Infrastructure\\Services\\CacheService.cs",
+              "RelativeDocumentMoniker": "RequestsManagement.Infrastructure\\Services\\CacheService.cs",
+              "ToolTip": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Infrastructure\\Services\\CacheService.cs",
+              "RelativeToolTip": "RequestsManagement.Infrastructure\\Services\\CacheService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAgwAgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-06T18:08:27.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RequestItem.cs",
+              "DocumentMoniker": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Core\\Entities\\RequestItem.cs",
+              "RelativeDocumentMoniker": "RequestsManagement.Core\\Entities\\RequestItem.cs",
+              "ToolTip": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Core\\Entities\\RequestItem.cs",
+              "RelativeToolTip": "RequestsManagement.Core\\Entities\\RequestItem.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAA+wCYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-06T17:35:46.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RequestStatusHistory.cs",
+              "DocumentMoniker": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Core\\Entities\\RequestStatusHistory.cs",
+              "RelativeDocumentMoniker": "RequestsManagement.Core\\Entities\\RequestStatusHistory.cs",
+              "ToolTip": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Core\\Entities\\RequestStatusHistory.cs",
+              "RelativeToolTip": "RequestsManagement.Core\\Entities\\RequestStatusHistory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-06T17:35:54.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20261006091448_AddRequestStatusHistoryTable.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Api\\Migrations\\20261006091448_AddRequestStatusHistoryTable.Designer.cs",
+              "RelativeDocumentMoniker": "RequestsManagement.Api\\Migrations\\20261006091448_AddRequestStatusHistoryTable.Designer.cs",
+              "ToolTip": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Api\\Migrations\\20261006091448_AddRequestStatusHistoryTable.Designer.cs",
+              "RelativeToolTip": "RequestsManagement.Api\\Migrations\\20261006091448_AddRequestStatusHistoryTable.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-06T18:54:37.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AggregationDtos.cs",
+              "DocumentMoniker": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Core\\DTOs\\AggregationDtos.cs",
+              "RelativeDocumentMoniker": "RequestsManagement.Core\\DTOs\\AggregationDtos.cs",
+              "ToolTip": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Core\\DTOs\\AggregationDtos.cs",
+              "RelativeToolTip": "RequestsManagement.Core\\DTOs\\AggregationDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-06T18:38:05.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20261004103346_AddAuditLogTable.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Api\\Migrations\\20261004103346_AddAuditLogTable.Designer.cs",
+              "RelativeDocumentMoniker": "RequestsManagement.Api\\Migrations\\20261004103346_AddAuditLogTable.Designer.cs",
+              "ToolTip": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Api\\Migrations\\20261004103346_AddAuditLogTable.Designer.cs",
+              "RelativeToolTip": "RequestsManagement.Api\\Migrations\\20261004103346_AddAuditLogTable.Designer.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-06T17:43:41.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Api\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "RequestsManagement.Api\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Api\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "RequestsManagement.Api\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-07T07:55:42.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20261004084336_InitialCreate.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Api\\Migrations\\20261004084336_InitialCreate.Designer.cs",
+              "RelativeDocumentMoniker": "RequestsManagement.Api\\Migrations\\20261004084336_InitialCreate.Designer.cs",
+              "ToolTip": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Api\\Migrations\\20261004084336_InitialCreate.Designer.cs",
+              "RelativeToolTip": "RequestsManagement.Api\\Migrations\\20261004084336_InitialCreate.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-06T17:43:35.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UpdateRequestStatusDto.cs",
+              "DocumentMoniker": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Core\\DTOs\\UpdateRequestStatusDto.cs",
+              "RelativeDocumentMoniker": "RequestsManagement.Core\\DTOs\\UpdateRequestStatusDto.cs",
+              "ToolTip": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Core\\DTOs\\UpdateRequestStatusDto.cs",
+              "RelativeToolTip": "RequestsManagement.Core\\DTOs\\UpdateRequestStatusDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-06T18:38:50.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RequestStatusHistoryDto.cs",
+              "DocumentMoniker": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Core\\DTOs\\RequestStatusHistoryDto.cs",
+              "RelativeDocumentMoniker": "RequestsManagement.Core\\DTOs\\RequestStatusHistoryDto.cs",
+              "ToolTip": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Core\\DTOs\\RequestStatusHistoryDto.cs",
+              "RelativeToolTip": "RequestsManagement.Core\\DTOs\\RequestStatusHistoryDto.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-06T18:38:49.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RequestFilterParameters.cs",
+              "DocumentMoniker": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Core\\DTOs\\RequestFilterParameters.cs",
+              "RelativeDocumentMoniker": "RequestsManagement.Core\\DTOs\\RequestFilterParameters.cs",
+              "ToolTip": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Core\\DTOs\\RequestFilterParameters.cs",
+              "RelativeToolTip": "RequestsManagement.Core\\DTOs\\RequestFilterParameters.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAABgAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-06T18:38:48.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Core\\DTOs\\RequestDto.cs",
+              "RelativeDocumentMoniker": "RequestsManagement.Core\\DTOs\\RequestDto.cs",
+              "ToolTip": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Core\\DTOs\\RequestDto.cs",
+              "RelativeToolTip": "RequestsManagement.Core\\DTOs\\RequestDto.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAAAIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-06T18:38:46.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "PagedResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Core\\DTOs\\PagedResponseDto.cs",
+              "RelativeDocumentMoniker": "RequestsManagement.Core\\DTOs\\PagedResponseDto.cs",
+              "ToolTip": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Core\\DTOs\\PagedResponseDto.cs",
+              "RelativeToolTip": "RequestsManagement.Core\\DTOs\\PagedResponseDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA2wAAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-06T18:38:43.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "RequestsManagement.Infrastructure",
+              "DocumentMoniker": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Infrastructure\\RequestsManagement.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "RequestsManagement.Infrastructure\\RequestsManagement.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Infrastructure\\RequestsManagement.Infrastructure.csproj",
+              "RelativeToolTip": "RequestsManagement.Infrastructure\\RequestsManagement.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-10-06T17:33:29.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RequestsManagement.Api.csproj",
+              "DocumentMoniker": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Api\\RequestsManagement.Api.csproj",
+              "RelativeDocumentMoniker": "RequestsManagement.Api\\RequestsManagement.Api.csproj",
+              "ToolTip": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Api\\RequestsManagement.Api.csproj",
+              "RelativeToolTip": "RequestsManagement.Api\\RequestsManagement.Api.csproj",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-10-04T08:35:42.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "20261006091448_AddRequestStatusHistoryTable.cs",
+              "DocumentMoniker": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Api\\Migrations\\20261006091448_AddRequestStatusHistoryTable.cs",
+              "RelativeDocumentMoniker": "RequestsManagement.Api\\Migrations\\20261006091448_AddRequestStatusHistoryTable.cs",
+              "ToolTip": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Api\\Migrations\\20261006091448_AddRequestStatusHistoryTable.cs",
+              "RelativeToolTip": "RequestsManagement.Api\\Migrations\\20261006091448_AddRequestStatusHistoryTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-06T09:14:49.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "RequestsManagement.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Api\\appsettings.json",
+              "RelativeToolTip": "RequestsManagement.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-10-04T08:39:39.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "20261004103346_AddAuditLogTable.cs",
+              "DocumentMoniker": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Api\\Migrations\\20261004103346_AddAuditLogTable.cs",
+              "RelativeDocumentMoniker": "RequestsManagement.Api\\Migrations\\20261004103346_AddAuditLogTable.cs",
+              "ToolTip": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Api\\Migrations\\20261004103346_AddAuditLogTable.cs",
+              "RelativeToolTip": "RequestsManagement.Api\\Migrations\\20261004103346_AddAuditLogTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-04T10:33:46.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "20261004084336_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Api\\Migrations\\20261004084336_InitialCreate.cs",
+              "RelativeDocumentMoniker": "RequestsManagement.Api\\Migrations\\20261004084336_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Api\\Migrations\\20261004084336_InitialCreate.cs",
+              "RelativeToolTip": "RequestsManagement.Api\\Migrations\\20261004084336_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-04T08:43:36.797Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+.table-card {
+  margin: 20px;
+  padding: 16px;
+}
+
+.filter-bar {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+
+  .filter-input {
+    min-width: 220px;
+  }
+}
+
+.w-100 {
+  width: 100%;
+}
+
+.status-badge {
+  color: #fff;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+  display: inline-block;
+}
+
+.spinner-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 32px;
+  color: #666;
+  font-size: 1.1rem;
+}

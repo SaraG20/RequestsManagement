@@ -1,0 +1,11 @@
+C:\Users\saram\source\repos\RequestsManagement\RequestsManagement.Api\RequestsManagement.Core\bin\Debug\net8.0\RequestsManagement.Core.deps.json
+C:\Users\saram\source\repos\RequestsManagement\RequestsManagement.Api\RequestsManagement.Core\bin\Debug\net8.0\RequestsManagement.Core.dll
+C:\Users\saram\source\repos\RequestsManagement\RequestsManagement.Api\RequestsManagement.Core\bin\Debug\net8.0\RequestsManagement.Core.pdb
+C:\Users\saram\source\repos\RequestsManagement\RequestsManagement.Api\RequestsManagement.Core\obj\Debug\net8.0\RequestsManagement.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\saram\source\repos\RequestsManagement\RequestsManagement.Api\RequestsManagement.Core\obj\Debug\net8.0\RequestsManagement.Core.AssemblyInfoInputs.cache
+C:\Users\saram\source\repos\RequestsManagement\RequestsManagement.Api\RequestsManagement.Core\obj\Debug\net8.0\RequestsManagement.Core.AssemblyInfo.cs
+C:\Users\saram\source\repos\RequestsManagement\RequestsManagement.Api\RequestsManagement.Core\obj\Debug\net8.0\RequestsManagement.Core.csproj.CoreCompileInputs.cache
+C:\Users\saram\source\repos\RequestsManagement\RequestsManagement.Api\RequestsManagement.Core\obj\Debug\net8.0\RequestsManagement.Core.dll
+C:\Users\saram\source\repos\RequestsManagement\RequestsManagement.Api\RequestsManagement.Core\obj\Debug\net8.0\refint\RequestsManagement.Core.dll
+C:\Users\saram\source\repos\RequestsManagement\RequestsManagement.Api\RequestsManagement.Core\obj\Debug\net8.0\RequestsManagement.Core.pdb
+C:\Users\saram\source\repos\RequestsManagement\RequestsManagement.Api\RequestsManagement.Core\obj\Debug\net8.0\ref\RequestsManagement.Core.dll

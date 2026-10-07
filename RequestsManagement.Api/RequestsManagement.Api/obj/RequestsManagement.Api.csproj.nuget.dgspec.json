@@ -1,0 +1,227 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Api\\RequestsManagement.Api.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Api\\RequestsManagement.Api.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Api\\RequestsManagement.Api.csproj",
+        "projectName": "RequestsManagement.Api",
+        "projectPath": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Api\\RequestsManagement.Api.csproj",
+        "packagesPath": "C:\\Users\\saram\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Api\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\saram\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Core\\RequestsManagement.Core.csproj": {
+                "projectPath": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Core\\RequestsManagement.Core.csproj"
+              },
+              "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Infrastructure\\RequestsManagement.Infrastructure.csproj": {
+                "projectPath": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Infrastructure\\RequestsManagement.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[8.0.31, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.31, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.6.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.403/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Core\\RequestsManagement.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Core\\RequestsManagement.Core.csproj",
+        "projectName": "RequestsManagement.Core",
+        "projectPath": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Core\\RequestsManagement.Core.csproj",
+        "packagesPath": "C:\\Users\\saram\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Core\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\saram\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.403/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Infrastructure\\RequestsManagement.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Infrastructure\\RequestsManagement.Infrastructure.csproj",
+        "projectName": "RequestsManagement.Infrastructure",
+        "projectPath": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Infrastructure\\RequestsManagement.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\saram\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Infrastructure\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\saram\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Core\\RequestsManagement.Core.csproj": {
+                "projectPath": "C:\\Users\\saram\\source\\repos\\RequestsManagement\\RequestsManagement.Api\\RequestsManagement.Core\\RequestsManagement.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[8.0.31, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.403/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

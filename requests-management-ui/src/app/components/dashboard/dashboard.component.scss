@@ -1,0 +1,39 @@
+.dashboard-container {
+  padding: 24px;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.stat-card {
+  position: relative;
+  border-right: 5px solid transparent;
+  border-left: none;
+
+  .card-title {
+    font-size: 1.1rem;
+    color: #555;
+    margin-bottom: 8px;
+  }
+
+  .card-value {
+    font-size: 2.2rem;
+    font-weight: bold;
+    color: #222;
+  }
+
+  &.border-blue { border-right-color: #1565c0; }
+  &.border-lightblue { border-right-color: #0288d1; }
+  &.border-yellow { border-right-color: #fbc02d; }
+  &.border-orange { border-right-color: #f57c00; }
+  &.border-green { border-right-color: #2e7d32; }
+  &.border-red { border-right-color: #c62828; }
+}
+
+.actions-bar {
+  margin-top: 16px;
+}

@@ -1,0 +1,95 @@
+<div dir="rtl" class="dialog-wrapper">
+  <h2 mat-dialog-title class="dialog-title">
+    פרטי בקשה #{{ data.id }}
+  </h2>
+
+  <mat-dialog-content class="dialog-content">
+    <div class="details-grid">
+      <div class="detail-row">
+        <strong>כותרת:</strong>
+        <span>{{ data.title }}</span>
+      </div>
+
+      <div class="detail-row">
+        <strong>ארגון:</strong>
+        <span>{{ data.organizationName }}</span>
+      </div>
+
+      <div class="detail-row">
+        <strong>עדיפות:</strong>
+        <span>{{ data.priority }}</span>
+      </div>
+
+      <div class="detail-row">
+        <strong>מוקצה ל:</strong>
+        <span>{{ data.assignedTo || 'לא הוקצה' }}</span>
+      </div>
+
+      <div class="detail-row">
+        <strong>תאריך יצירה:</strong>
+        <span>{{ data.createdAt | date:'dd/MM/yyyy HH:mm' }}</span>
+      </div>
+    </div>
+
+    <!-- עדכון סטטוס -->
+ <div class="field-row">
+  <mat-form-field appearance="outline" class="w-100 status-field">
+    <mat-label>עדכון סטטוס</mat-label>
+    <mat-select [(ngModel)]="selectedStatus" placeholder="בחר סטטוס חדש...">
+      <mat-option [value]="null" disabled>בחר סטטוס חדש...</mat-option>
+      
+      <mat-option [value]="0" [disabled]="data.status === 0">
+        {{ getStatusLabel(0) }}
+      </mat-option>
+      <mat-option [value]="1" [disabled]="data.status === 1">
+        {{ getStatusLabel(1) }}
+      </mat-option>
+      <mat-option [value]="2" [disabled]="data.status === 2">
+        {{ getStatusLabel(2) }}
+      </mat-option>
+      <mat-option [value]="3" [disabled]="data.status === 3">
+        {{ getStatusLabel(3) }}
+      </mat-option>
+    </mat-select>
+  </mat-form-field>
+</div>
+
+    <hr class="divider" />
+
+    <!-- היסטוריית השינויים (Audit Log) -->
+    <div class="history-section">
+      <h3>היסטוריית שינויי סטטוס</h3>
+
+      @if (isLoadingHistory) {
+        <div class="spinner-container">
+          <mat-spinner diameter="30"></mat-spinner>
+        </div>
+      } @else if (historyList.length === 0) {
+        <p class="empty-history">לא בוצעו שינויים בסטטוס עדיין.</p>
+      } @else {
+        <ul class="history-list">
+          @for (item of historyList; track item.id) {
+            <li class="history-item">
+              <span class="history-date">{{ item.changedAt | date:'dd/MM/yyyy HH:mm' }}</span>
+              <span class="history-desc">
+                השתנה מ-<strong>{{ getStatusLabel(item.oldStatus) }}</strong>
+                ל-<strong>{{ getStatusLabel(item.newStatus) }}</strong>
+              </span>
+            </li>
+          }
+        </ul>
+      }
+    </div>
+  </mat-dialog-content>
+
+  <mat-dialog-actions align="start" class="dialog-actions">
+    <button 
+      mat-raised-button 
+      color="primary" 
+      (click)="saveStatus()" 
+      [disabled]="isSaving || selectedStatus === null || selectedStatus === data.status">
+      {{ isSaving ? 'שומר...' : 'שמירה' }}
+    </button>
+    <button mat-button (click)="close()">ביטול</button>
+  </mat-dialog-actions>
+</div>
